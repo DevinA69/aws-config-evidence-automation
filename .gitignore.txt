@@ -1,0 +1,19 @@
+# Python venv and cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Local env and logs
+.env
+*.log
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Evidence outputs (keep repo small)
+project-2-evidence-automation/evidence/*.csv
+project-2-evidence-automation/evidence/*.md

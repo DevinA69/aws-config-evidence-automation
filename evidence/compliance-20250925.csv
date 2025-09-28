@@ -1,0 +1,3 @@
+Account,Region,Control,Frameworks,RuleName,Bucket,PolicyPublic,ConfigCompliance,Annotation
+437387547023,us-east-1,No public S3 buckets,SOC 2 (Security); ISO 27001 (Annex A access control),s3-bucket-public-read-prohibited,devin-config-logs-123,False,COMPLIANT,
+437387547023,us-east-1,No public S3 buckets,SOC 2 (Security); ISO 27001 (Annex A access control),s3-bucket-public-read-prohibited,devin-test-bucket-1,True,COMPLIANT,
